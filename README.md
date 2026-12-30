@@ -43,6 +43,14 @@
 5. npm run dev 명령어로 개발 서버를 실행합니다.
 6. http://localhost:5173 에 접속합니다.
 
+### 실행 명령어
+```bash
+git clone https://github.com/tajoral87-code/1-2-WHY-Investment-Watchlist.git
+cd 1-2-WHY-Investment-Watchlist
+npm install
+npm run dev
+```
+
 ## 페이지 구성
 
 | 경로 | 기능 |
@@ -85,7 +93,25 @@ Supabase Auth와 ProtectedRoute를 활용하여 로그인한 사용자만 관심
 
 ## 배포
 
-Vercel 배포 후 서비스 URL을 추가할 예정입니다.
+- 서비스 URL: https://1-2-why-investment-watchlist.vercel.app/
+- GitHub: https://github.com/tajoral87-code/1-2-WHY-Investment-Watchlist
+- 배포 플랫폼: Vercel
+
+## 평가용 계정
+
+- 이메일: why-demo@example.com
+- 비밀번호: 평가자에게 별도 제공
+
+## 기능 검증 결과
+
+- ESLint 검사 및 Production 빌드 통과
+- 배포 환경 CRUD 정상 작동
+- 검색 및 상태 필터 정상 작동
+- 다크 모드 및 새로고침 후 설정 유지
+- 모바일 반응형 화면 확인
+- 로그인, 로그아웃 및 보호된 경로 확인
+- 사용자별 종목 목록 분리 및 타 계정 상세 조회 차단 확인
+- 네트워크 연결 실패 시 오류 화면 표시 확인
 
 ## 개발 목적
 
